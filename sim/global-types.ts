@@ -61,7 +61,7 @@ declare namespace TierTypes {
 		"7UBL" | "7U" | "8UBL" | "8U" | "9UBL" | "9U" | "10UBL" | "10U" | "11UBL" | "11U" | "NFE" | "LC";
 	export type Doubles = "DUber" | "(DUber)" | "DOU" | "(DOU)" | "DBL" | "DUU" | "(DUU)" | "NFE" | "LC";
 	export type Other = "Unreleased" | "Illegal" | "CAP" | "CAP NFE" | "CAP LC" | "Petmod" | "1" | "2" | "3" | "4" |
-	 "5" | "6" | "7" | "8" | "9" | "10" | "11" | "12" | "13" | "14" | "15" | "16" | "17" | "18";
+		"5" | "6" | "7" | "8" | "9" | "10" | "11" | "12" | "13" | "14" | "15" | "16" | "17" | "18";
 }
 
 interface EventInfo {
