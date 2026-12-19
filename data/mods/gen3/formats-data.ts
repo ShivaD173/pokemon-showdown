@@ -204,7 +204,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 		tier: "RU",
 	},
 	abra: {
-		tier: "ZU",
+		tier: "ZUBL",
 	},
 	kadabra: {
 		tier: "UUBL",
@@ -618,7 +618,7 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 		tier: "SU",
 	},
 	yanma: {
-		tier: "ZU",
+		tier: "ZUBL",
 	},
 	wooper: {
 		tier: "LC",
